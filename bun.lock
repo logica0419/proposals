@@ -5,7 +5,7 @@
     "": {
       "name": "proposals",
       "devDependencies": {
-        "@textlint-ja/textlint-rule-preset-ai-writing": "1.7.2",
+        "@textlint-ja/textlint-rule-preset-ai-writing": "1.7.4",
         "oxfmt": "0.84.0",
         "slopless": "0.2.42",
         "textlint": "16.2.1",
@@ -84,7 +84,7 @@
 
     "@oxfmt/binding-win32-x64-msvc": ["@oxfmt/binding-win32-x64-msvc@0.84.0", "", { "os": "win32", "cpu": "x64" }, "sha512-7m96vh8e7x9W5mcAXtHEVndm2GJSXZ0ixh2PaQIQXNgJ/MBVNBF1eQaElzE+a4GuRGTn4OmrPbEni1SZNDFtnA=="],
 
-    "@textlint-ja/textlint-rule-preset-ai-writing": ["@textlint-ja/textlint-rule-preset-ai-writing@1.7.2", "", { "dependencies": { "@textlint/regexp-string-matcher": "^2.0.2", "kuromojin": "^3.1.0", "textlint-util-to-string": "^3.3.6" } }, "sha512-Fac3wKhbX5ZptCA6FQXTuaApBr8ZbiR1HYOEZ/ybagINm2cYasjsfLZeywx7fLtptHpRaSzfLQfCyrdg929aBA=="],
+    "@textlint-ja/textlint-rule-preset-ai-writing": ["@textlint-ja/textlint-rule-preset-ai-writing@1.7.4", "", { "dependencies": { "@textlint/regexp-string-matcher": "^2.0.2", "kuromojin": "^3.1.0", "textlint-util-to-string": "^3.3.6" } }, "sha512-7GPnIgIHKH8LX+Dn81LEgT3xwVE9GKWHxxoqXOpFTjwBPLNSdgomxh/+VMhKmLGR0kPttMcJvfK9R/SuUYtt2g=="],
 
     "@textlint/ast-node-types": ["@textlint/ast-node-types@15.8.0", "", {}, "sha512-5CiH9COYmovWmExQgs7763DzX6Gy9zjkjJ7JxCC95wyTcjwQn/8poNF6fv3qzRlmx8CRRde8DHr9FcgAAiPzgw=="],
 
